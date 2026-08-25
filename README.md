@@ -18,11 +18,17 @@
 ### Tech Stack
 
 **Frontend:** React.js, TypeScript, Vite, Tailwind CSS, Motion
+
 **Backend:** Node.js, Express.js
+
 **AI:** Google Gemini API
+
 **Database & Authentication:** Firebase Authentication, Cloud Firestore
+
 **Maps & Location:** Google Maps, Leaflet, React Leaflet
+
 **Communication:** Twilio
+
 **Tools:** Git, GitHub, VS Code
 
 ### Project Goal
